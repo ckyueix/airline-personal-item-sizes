@@ -1,0 +1,303 @@
+{
+  "snapshotDate": "2026-12-15",
+  "sourceVerificationPeriod": "2026-12",
+  "airlines": [
+    {
+      "id": "breeze-airways",
+      "name": "Breeze Airways",
+      "comparisonUnit": "in",
+      "officialPolicyUrl": "https://www.flybreeze.com/support?a=Bag-Allowance-and-Dimensions---id--EvTT15-VRZWup0Ivwy_VhA",
+      "personalItem": {
+        "dimensions": {
+          "in": [
+            17,
+            13,
+            8
+          ],
+          "cm": [
+            43,
+            33,
+            20
+          ]
+        },
+        "weight": null,
+        "fareAllowance": "Free on all fares",
+        "notes": "Wheels and handles count toward total dimensions. Must fit under the seat in front of you."
+      }
+    },
+    {
+      "id": "sun-country",
+      "name": "Sun Country Airlines",
+      "comparisonUnit": "in",
+      "officialPolicyUrl": "https://www.suncountry.com/bags-optional-services",
+      "personalItem": {
+        "dimensions": {
+          "in": [
+            17,
+            13,
+            9
+          ],
+          "cm": [
+            43,
+            33,
+            23
+          ]
+        },
+        "weight": null,
+        "fareAllowance": "Free underseat item",
+        "notes": "Must fit completely under the seat in front of you."
+      }
+    },
+    {
+      "id": "volaris",
+      "name": "Volaris",
+      "comparisonUnit": "cm",
+      "officialPolicyUrl": "https://cms.volaris.com/en/travel-info/baggage-policy/",
+      "personalItem": {
+        "dimensions": {
+          "in": [
+            17.7,
+            13.8,
+            7.9
+          ],
+          "cm": [
+            45,
+            35,
+            20
+          ]
+        },
+        "weight": null,
+        "fareAllowance": "Free on all fares",
+        "notes": "Must fit under the seat in front of you. When traveling with a carry-on, combined weight must not exceed 20 kg (44 lb)."
+      },
+      "combinedCabinWeight": {
+        "kg": 20,
+        "lb": 44,
+        "label": "Combined personal item + carry-on max 20 kg (44 lb)"
+      }
+    },
+    {
+      "id": "avelo-airlines",
+      "name": "Avelo Airlines",
+      "comparisonUnit": "in",
+      "officialPolicyUrl": "https://www.aveloair.com/help/carry-on-bags",
+      "personalItem": {
+        "dimensions": {
+          "in": [
+            17,
+            13,
+            9
+          ],
+          "cm": [
+            43,
+            33,
+            22
+          ]
+        },
+        "weight": null,
+        "fareAllowance": "Free on all fares",
+        "notes": "Underseat space can vary slightly depending on your seat position and aircraft."
+      }
+    },
+    {
+      "id": "porter-airlines",
+      "name": "Porter Airlines",
+      "comparisonUnit": "cm",
+      "officialPolicyUrl": "https://porterpass.flyporter.com/en-ca/files/Conditions-of-Carriage.pdf",
+      "personalItem": {
+        "dimensions": {
+          "in": [
+            17,
+            13,
+            6
+          ],
+          "cm": [
+            43,
+            33,
+            16
+          ]
+        },
+        "weight": null,
+        "fareAllowance": "Free on all fares including Basic",
+        "notes": "Very slim 6-inch (16 cm) depth limit—overstuffed backpacks easily exceed it."
+      }
+    },
+    {
+      "id": "flair-airlines",
+      "name": "Flair Airlines",
+      "comparisonUnit": "cm",
+      "officialPolicyUrl": "https://www.flyflair.com/travel-info/baggage",
+      "personalItem": {
+        "dimensions": {
+          "in": [
+            16.9,
+            13,
+            5.9
+          ],
+          "cm": [
+            43,
+            33,
+            15
+          ]
+        },
+        "weight": {
+          "lb": 15.5,
+          "kg": 7
+        },
+        "fareAllowance": "Free on all fares",
+        "notes": "Strict gate sizer box enforcement—bag must fit inside without excessive forcing."
+      }
+    },
+    {
+      "id": "zipair",
+      "name": "ZIPAIR",
+      "comparisonUnit": "cm",
+      "officialPolicyUrl": "https://www.zipair.net/en/service/baggage",
+      "personalItem": {
+        "dimensions": {
+          "in": [
+            17.7,
+            13.8,
+            9.8
+          ],
+          "cm": [
+            45,
+            35,
+            25
+          ]
+        },
+        "weight": {
+          "lb": 15.4,
+          "kg": 7
+        },
+        "fareAllowance": "Included in free 2-piece / 7 kg cabin allowance",
+        "notes": "Generous 25 cm (9.8 in) depth, but shares the strict 7 kg combined weight cap with your 1st cabin item."
+      },
+      "combinedCabinWeight": {
+        "kg": 7,
+        "lb": 15.4,
+        "upgradeKg": 15,
+        "upgradeLb": 33.1,
+        "label": "Combined 2 cabin pieces max 7 kg (15.4 lb) free; +8 kg upgrade (15 kg total) online 24h+ before departure"
+      }
+    },
+    {
+      "id": "norse-atlantic",
+      "name": "Norse Atlantic Airways",
+      "comparisonUnit": "cm",
+      "officialPolicyUrl": "https://help.flynorse.com/articles/hand-baggage",
+      "personalItem": {
+        "dimensions": {
+          "in": [
+            15.5,
+            11.5,
+            5.5
+          ],
+          "cm": [
+            40,
+            30,
+            15
+          ]
+        },
+        "weight": null,
+        "fareAllowance": "Free (Premium: 45 × 36 × 22 cm / 17 × 14 × 8 in)",
+        "notes": "Economy: 40 × 30 × 15 cm (15.5 × 11.5 × 5.5 in). Premium: 45 × 36 × 22 cm (17 × 14 × 8 in)."
+      },
+      "cabinVariants": {
+        "economy": {
+          "name": "Economy",
+          "personalItem": {
+            "dimensions": {
+              "in": [
+                15.5,
+                11.5,
+                5.5
+              ],
+              "cm": [
+                40,
+                30,
+                15
+              ]
+            },
+            "weight": null,
+            "fareAllowance": "Free underseat bag",
+            "notes": "Very tight 5.5-inch (15 cm) depth limit. Dimensions include wheels, handles, and external pockets."
+          }
+        },
+        "premium": {
+          "name": "Premium",
+          "personalItem": {
+            "dimensions": {
+              "in": [
+                17,
+                14,
+                8
+              ],
+              "cm": [
+                45,
+                36,
+                22
+              ]
+            },
+            "weight": null,
+            "fareAllowance": "Free underseat bag",
+            "notes": "Generous Premium underseat allowance. Dimensions include wheels, handles, and external pockets."
+          }
+        }
+      }
+    },
+    {
+      "id": "allegiant-air",
+      "name": "Allegiant Air",
+      "comparisonUnit": "in",
+      "officialPolicyUrl": "https://www.allegiantair.com/baggage-1",
+      "officialFeeUrl": "https://www.allegiantair.com/popup/optional-services-fees",
+      "verifiedOn": "2026-12-14",
+      "personalItem": {
+        "dimensions": {
+          "in": [
+            18,
+            14,
+            8
+          ],
+          "cm": [
+            45,
+            35,
+            20
+          ]
+        },
+        "weight": null,
+        "fareAllowance": "One free per passenger",
+        "notes": "Includes exterior pockets, handles and wheels. The bag must fit fully under the seat."
+      }
+    },
+    {
+      "id": "easyjet",
+      "name": "easyJet",
+      "comparisonUnit": "cm",
+      "officialPolicyUrl": "https://www.easyjet.com/en/help/baggage/cabin-bags",
+      "officialFeeUrl": "https://www.easyjet.com/en/help-centre/policy-terms-and-conditions/fees-charges",
+      "verifiedOn": "2026-12-14",
+      "personalItem": {
+        "dimensions": {
+          "in": [
+            17.716535433070867,
+            14.173228346456693,
+            7.874015748031496
+          ],
+          "cm": [
+            45,
+            36,
+            20
+          ]
+        },
+        "weight": {
+          "lb": 33.06933932773163,
+          "kg": 15
+        },
+        "fareAllowance": "One free with every fare",
+        "notes": "Measure the bag with wheels and handles. It must fit underneath the seat in front of you."
+      }
+    }
+  ]
+}
